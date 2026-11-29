@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-11-28T15:29:10.144080+00:00",
+  "fetched_at": "2026-11-29T15:30:32.092582+00:00",
   "creator": {
     "nickname": "桜星雨夜",
     "urlname": "squallxxx",
     "followerCount": 96,
     "followingCount": 42,
-    "noteCount": 243,
+    "noteCount": 244,
     "magazineCount": 4
   },
   "notes": [
@@ -20,11 +20,21 @@
       "type": "TextNote"
     },
     {
+      "id": 193909808,
+      "key": "n6992ee4799b3",
+      "title": "｢Closer｣を聴いてほしい",
+      "published_at": "2026-11-29T07:39:50+09:00",
+      "likes": 3,
+      "comments": 0,
+      "price": 0,
+      "type": "TextNote"
+    },
+    {
       "id": 193013811,
       "key": "n078a67cb3489",
       "title": "2026年に出会った楽曲のこと",
       "published_at": "2026-11-25T06:53:54+09:00",
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
@@ -34,7 +44,7 @@
       "key": "n1001009faa4a",
       "title": "職場用の1本に。",
       "published_at": "2026-11-22T09:26:06+09:00",
-      "likes": 7,
+      "likes": 8,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
