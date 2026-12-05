@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-04T14:47:34.182265+00:00",
+  "fetched_at": "2026-12-05T15:34:33.719442+00:00",
   "creator": {
     "nickname": "桜星雨夜",
     "urlname": "squallxxx",
-    "followerCount": 97,
+    "followerCount": 98,
     "followingCount": 42,
     "noteCount": 245,
     "magazineCount": 4
@@ -14,7 +14,7 @@
       "key": "ne4c3393718d8",
       "title": "【Webツール】ブラウザだけで本になる！無料組版ツール「言ノ葉Editer」",
       "published_at": "2026-08-15T13:54:07+09:00",
-      "likes": 30,
+      "likes": 31,
       "comments": 2,
       "price": 0,
       "type": "TextNote"
@@ -24,7 +24,7 @@
       "key": "n3b9624070fa2",
       "title": "創作月報：2026/11",
       "published_at": "2026-12-02T19:17:04+09:00",
-      "likes": 3,
+      "likes": 4,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
@@ -34,7 +34,7 @@
       "key": "n6992ee4799b3",
       "title": "｢Closer｣を聴いてほしい",
       "published_at": "2026-11-29T07:39:50+09:00",
-      "likes": 5,
+      "likes": 6,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
@@ -314,7 +314,7 @@
       "key": "n2a2097c92d90",
       "title": "言ノ葉Editerの裏話をしよう",
       "published_at": "2026-08-19T08:31:24+09:00",
-      "likes": 7,
+      "likes": 8,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
@@ -994,7 +994,7 @@
       "key": "n0fdeb87b42b0",
       "title": "Task Notesを使い始めた",
       "published_at": "2025-11-23T16:30:47+09:00",
-      "likes": 17,
+      "likes": 18,
       "comments": 1,
       "price": 0,
       "type": "TextNote"
@@ -1104,7 +1104,7 @@
       "key": "n32bf9d58150d",
       "title": "創作ノート２冊目が終わった",
       "published_at": "2025-10-08T23:00:07+09:00",
-      "likes": 8,
+      "likes": 9,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
