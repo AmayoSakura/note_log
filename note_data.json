@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-05T15:34:33.719442+00:00",
+  "fetched_at": "2026-12-06T15:37:30.355623+00:00",
   "creator": {
     "nickname": "桜星雨夜",
     "urlname": "squallxxx",
     "followerCount": 98,
     "followingCount": 42,
-    "noteCount": 245,
+    "noteCount": 246,
     "magazineCount": 4
   },
   "notes": [
@@ -16,6 +16,16 @@
       "published_at": "2026-08-15T13:54:07+09:00",
       "likes": 31,
       "comments": 2,
+      "price": 0,
+      "type": "TextNote"
+    },
+    {
+      "id": 195447055,
+      "key": "n574b7968da66",
+      "title": "買ってよかったものの話（ver.2026）",
+      "published_at": "2026-12-06T10:08:41+09:00",
+      "likes": 2,
+      "comments": 0,
       "price": 0,
       "type": "TextNote"
     },
@@ -394,7 +404,7 @@
       "key": "n8f8e09597b01",
       "title": "スマートウォッチデビューした",
       "published_at": "2026-07-19T10:37:59+09:00",
-      "likes": 4,
+      "likes": 5,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
@@ -2352,6 +2362,16 @@
   ],
   "magazines": [
     {
+      "id": 7221163,
+      "key": "m391a6a9d1fe5",
+      "title": "【買ったもの】",
+      "description": "ガジェットをメインとした買い物記録。",
+      "note_count": 27,
+      "likes": 0,
+      "is_default": false,
+      "updated_at": null
+    },
+    {
       "id": 7221129,
       "key": "mc3fbb7be0052",
       "title": "【創作活動】",
@@ -2377,16 +2397,6 @@
       "title": "【デジタルツール】",
       "description": "IT職ではない人間がフロントエンドと戦ってたりobsidianやAIを好きなように使ってたりする記録。",
       "note_count": 36,
-      "likes": 0,
-      "is_default": false,
-      "updated_at": null
-    },
-    {
-      "id": 7221163,
-      "key": "m391a6a9d1fe5",
-      "title": "【買ったもの】",
-      "description": "ガジェットをメインとした買い物記録。",
-      "note_count": 26,
       "likes": 0,
       "is_default": false,
       "updated_at": null
