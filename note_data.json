@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-08T18:17:30.406915+00:00",
+  "fetched_at": "2026-12-09T20:51:58.223705+00:00",
   "creator": {
     "nickname": "桜星雨夜",
     "urlname": "squallxxx",
     "followerCount": 99,
     "followingCount": 42,
-    "noteCount": 246,
+    "noteCount": 247,
     "magazineCount": 4
   },
   "notes": [
@@ -16,6 +16,16 @@
       "published_at": "2026-08-15T13:54:07+09:00",
       "likes": 32,
       "comments": 2,
+      "price": 0,
+      "type": "TextNote"
+    },
+    {
+      "id": 196044934,
+      "key": "nae543f6609e6",
+      "title": "カラコンを楽しむ",
+      "published_at": "2026-12-09T06:41:05+09:00",
+      "likes": 3,
+      "comments": 0,
       "price": 0,
       "type": "TextNote"
     },
@@ -1164,7 +1174,7 @@
       "key": "n42f284d6786e",
       "title": "万年筆ケースが欲しくて",
       "published_at": "2025-09-21T09:32:15+09:00",
-      "likes": 11,
+      "likes": 12,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
@@ -1784,7 +1794,7 @@
       "key": "nb8ee2507184d",
       "title": "出会いは大切",
       "published_at": "2025-02-19T18:19:57+09:00",
-      "likes": 8,
+      "likes": 9,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
