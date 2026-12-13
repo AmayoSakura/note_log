@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-12T22:05:44.933866+00:00",
+  "fetched_at": "2026-12-13T21:28:02.443698+00:00",
   "creator": {
     "nickname": "桜星雨夜",
     "urlname": "squallxxx",
     "followerCount": 100,
     "followingCount": 42,
-    "noteCount": 247,
+    "noteCount": 248,
     "magazineCount": 4
   },
   "notes": [
@@ -16,6 +16,16 @@
       "published_at": "2026-08-15T13:54:07+09:00",
       "likes": 32,
       "comments": 2,
+      "price": 0,
+      "type": "TextNote"
+    },
+    {
+      "id": 197007881,
+      "key": "nd2c5814fb94b",
+      "title": "雑記：大掃除の季節",
+      "published_at": "2026-12-13T11:16:43+09:00",
+      "likes": 3,
+      "comments": 0,
       "price": 0,
       "type": "TextNote"
     },
@@ -2376,7 +2386,7 @@
       "key": "m391a6a9d1fe5",
       "title": "【買ったもの】",
       "description": "ガジェットをメインとした買い物記録。",
-      "note_count": 27,
+      "note_count": 28,
       "likes": 0,
       "is_default": false,
       "updated_at": null
