@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-16T02:17:20.843667+00:00",
+  "fetched_at": "2026-12-16T17:10:59.702649+00:00",
   "creator": {
     "nickname": "桜星雨夜",
     "urlname": "squallxxx",
     "followerCount": 100,
     "followingCount": 42,
-    "noteCount": 248,
+    "noteCount": 249,
     "magazineCount": 4
   },
   "notes": [
@@ -16,6 +16,16 @@
       "published_at": "2026-08-15T13:54:07+09:00",
       "likes": 32,
       "comments": 2,
+      "price": 0,
+      "type": "TextNote"
+    },
+    {
+      "id": 197729109,
+      "key": "nf8594e4696ea",
+      "title": "忘年インクを考える",
+      "published_at": "2026-12-16T12:21:06+09:00",
+      "likes": 4,
+      "comments": 0,
       "price": 0,
       "type": "TextNote"
     },
@@ -2382,6 +2392,16 @@
   ],
   "magazines": [
     {
+      "id": 7735717,
+      "key": "m718db05db3b5",
+      "title": "【万年筆】",
+      "description": "万年筆の話まとめ。",
+      "note_count": 47,
+      "likes": 0,
+      "is_default": false,
+      "updated_at": null
+    },
+    {
       "id": 7221163,
       "key": "m391a6a9d1fe5",
       "title": "【買ったもの】",
@@ -2397,16 +2417,6 @@
       "title": "【創作活動】",
       "description": "一次創作関連の記事をまとめています。",
       "note_count": 53,
-      "likes": 0,
-      "is_default": false,
-      "updated_at": null
-    },
-    {
-      "id": 7735717,
-      "key": "m718db05db3b5",
-      "title": "【万年筆】",
-      "description": "万年筆の話まとめ。",
-      "note_count": 46,
       "likes": 0,
       "is_default": false,
       "updated_at": null
