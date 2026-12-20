@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-19T11:59:32.984118+00:00",
+  "fetched_at": "2026-12-20T12:08:37.377336+00:00",
   "creator": {
     "nickname": "桜星雨夜",
     "urlname": "squallxxx",
     "followerCount": 101,
     "followingCount": 42,
-    "noteCount": 249,
+    "noteCount": 250,
     "magazineCount": 4
   },
   "notes": [
@@ -14,8 +14,18 @@
       "key": "ne4c3393718d8",
       "title": "【Webツール】ブラウザだけで本になる！無料組版ツール「言ノ葉Editer」",
       "published_at": "2026-08-15T13:54:07+09:00",
-      "likes": 32,
+      "likes": 33,
       "comments": 2,
+      "price": 0,
+      "type": "TextNote"
+    },
+    {
+      "id": 198631815,
+      "key": "ne3363218d4e7",
+      "title": "チャームを付け替える",
+      "published_at": "2026-12-20T11:16:54+09:00",
+      "likes": 2,
+      "comments": 0,
       "price": 0,
       "type": "TextNote"
     },
@@ -24,7 +34,7 @@
       "key": "nf8594e4696ea",
       "title": "忘年インクを考える",
       "published_at": "2026-12-16T12:21:06+09:00",
-      "likes": 8,
+      "likes": 9,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
@@ -2392,21 +2402,21 @@
   ],
   "magazines": [
     {
-      "id": 7735717,
-      "key": "m718db05db3b5",
-      "title": "【万年筆】",
-      "description": "万年筆の話まとめ。",
-      "note_count": 47,
+      "id": 7221163,
+      "key": "m391a6a9d1fe5",
+      "title": "【買ったもの】",
+      "description": "ガジェットをメインとした買い物記録。",
+      "note_count": 29,
       "likes": 0,
       "is_default": false,
       "updated_at": null
     },
     {
-      "id": 7221163,
-      "key": "m391a6a9d1fe5",
-      "title": "【買ったもの】",
-      "description": "ガジェットをメインとした買い物記録。",
-      "note_count": 28,
+      "id": 7735717,
+      "key": "m718db05db3b5",
+      "title": "【万年筆】",
+      "description": "万年筆の話まとめ。",
+      "note_count": 47,
       "likes": 0,
       "is_default": false,
       "updated_at": null
