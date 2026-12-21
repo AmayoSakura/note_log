@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-20T12:08:37.377336+00:00",
+  "fetched_at": "2026-12-21T15:08:48.662773+00:00",
   "creator": {
     "nickname": "桜星雨夜",
     "urlname": "squallxxx",
-    "followerCount": 101,
+    "followerCount": 100,
     "followingCount": 42,
     "noteCount": 250,
     "magazineCount": 4
@@ -24,7 +24,7 @@
       "key": "ne3363218d4e7",
       "title": "チャームを付け替える",
       "published_at": "2026-12-20T11:16:54+09:00",
-      "likes": 2,
+      "likes": 5,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
@@ -64,7 +64,7 @@
       "key": "n574b7968da66",
       "title": "買ってよかったものの話（ver.2026）",
       "published_at": "2026-12-06T10:08:41+09:00",
-      "likes": 4,
+      "likes": 5,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
