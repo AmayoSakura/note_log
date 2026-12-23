@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-22T13:57:01.965919+00:00",
+  "fetched_at": "2026-12-23T13:43:20.329892+00:00",
   "creator": {
     "nickname": "桜星雨夜",
     "urlname": "squallxxx",
     "followerCount": 100,
     "followingCount": 42,
-    "noteCount": 250,
+    "noteCount": 251,
     "magazineCount": 4
   },
   "notes": [
@@ -20,11 +20,21 @@
       "type": "TextNote"
     },
     {
+      "id": 199204359,
+      "key": "n2034ee264d93",
+      "title": "2026年やりたかったことを振り返る",
+      "published_at": "2026-12-23T12:18:09+09:00",
+      "likes": 4,
+      "comments": 1,
+      "price": 0,
+      "type": "TextNote"
+    },
+    {
       "id": 198631815,
       "key": "ne3363218d4e7",
       "title": "チャームを付け替える",
       "published_at": "2026-12-20T11:16:54+09:00",
-      "likes": 7,
+      "likes": 8,
       "comments": 0,
       "price": 0,
       "type": "TextNote"
